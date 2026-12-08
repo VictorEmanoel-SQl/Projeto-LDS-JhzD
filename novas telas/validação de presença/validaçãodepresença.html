@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Validação de Presença - IFCE</title>
+    <link rel="stylesheet" href="validaçãodepresença.css">
+
+    <!-- Ícones -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="logo-area">
+            <img src="" alt="Logo IFCE">
+            <h2>Portal IFCE Eventos</h2>
+        </div>
+
+        <div class="perfil">
+            <i class="fa-regular fa-user"></i>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo">
+
+        <a href="#" class="voltar">
+            <i class="fa-solid fa-chevron-left"></i>
+        </a>
+
+        <!-- TÍTULO -->
+        <section class="titulo-area">
+            <div>
+                <h1>Validação de presença</h1>
+                <p>São João - IFCE Cedro</p>
+            </div>
+
+            <button class="btn-adicionar-topo">
+                Adicionar participante
+            </button>
+        </section>
+
+        <!-- CONTADORES -->
+        <section class="contadores">
+
+            <div class="card-presenca">
+                <h2>0</h2>
+                <p>Presença</p>
+            </div>
+
+            <div class="card-ausente">
+                <h2>0</h2>
+                <p>Ausente</p>
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+        <section class="formulario">
+
+            <h2>Adicionar participante</h2>
+
+            <form>
+
+                <div class="campos">
+
+                    <div class="campo">
+                        <label for="nome">Nome:</label>
+                        <input
+                            type="text"
+                            id="nome"
+                            placeholder="Ex: Daniel Borges da Costa"
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="email">E-mail:</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Ex: danielborges123@gmail.com"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="botoes-formulario">
+                    <button type="submit" class="btn-adicionar">
+                        Adicionar
+                    </button>
+
+                    <button type="reset" class="btn-cancelar">
+                        Cancelar
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+        <!-- PESQUISA -->
+        <div class="pesquisa">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input
+                type="search"
+                placeholder="Buscar participantes..."
+            >
+        </div>
+
+        <!-- LISTA DE PARTICIPANTES -->
+        <section class="lista-participantes">
+
+            <p>Nenhum participante se cadastrou nesse evento.</p>
+
+        </section>
+
+        <!-- VOLTAR AO TOPO -->
+        <a href="#" class="topo">
+            <i class="fa-solid fa-arrow-up"></i>
+        </a>
+
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer class="rodape">
+
+        <div class="rodape-descricao">
+
+            <div class="rodape-logo">
+                <img src="" alt="Logo IFCE">
+                <h3>Portal IFCE Eventos</h3>
+            </div>
+
+            <p>
+                Plataforma de visualização<br>
+                de Eventos no IFCE - Campus<br>
+                Cedro.
+            </p>
+
+        </div>
+
+        <div class="rodape-contato">
+
+            <h3>Contato</h3>
+
+            <p>
+                <i class="fa-brands fa-instagram"></i>
+                Ifce31@gmail.com
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i>
+                (88) 9 9999-9999
+            </p>
+
+            <p>
+                <i class="fa-solid fa-location-arrow"></i>
+                Rua João Pessoa, 123, Cedro-CE
+            </p>
+
+        </div>
+
+        <div class="rodape-desenvolvedores">
+
+            <h3>Desenvolvedores</h3>
+
+            <p><i class="fa-regular fa-user"></i> Alisson</p>
+            <p><i class="fa-regular fa-user"></i> Ana Clara</p>
+            <p><i class="fa-regular fa-user"></i> João Vitor</p>
+            <p><i class="fa-regular fa-user"></i> Victor Emanuel</p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

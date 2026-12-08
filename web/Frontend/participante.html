@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portal IFCE Eventos</title>
+
+    <script src="js/auth-guard.js?v=8"></script>
+    <link rel="preload" href="css/base.css?v=8" as="style" />
+    <link rel="stylesheet" href="css/base.css?v=8" />
+    <link rel="stylesheet" href="css/participante.css?v=8" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+  </head>
+  <body>
+    <header class="cabecalho">
+      <div class="logo-titulo">
+        <picture>
+          <source type="image/webp" srcset="assets/logoif-160.webp" />
+          <img src="assets/logoif-160.webp" width="58" height="56" loading="lazy" decoding="async" alt="Logo IFCE" />
+        </picture>
+        <h2>Portal IFCE Eventos</h2>
+      </div>
+
+      <div class="acoes">
+        <div class="pesquisa">
+          <input type="text" placeholder="Pesquisar Eventos" aria-label="Pesquisar eventos" />
+          <button type="button" aria-label="Pesquisar" class="btn-bounce"><i aria-hidden="true">⌕</i></button>
+        </div>
+
+        <button class="perfil" onclick="abrirPerfil()" aria-label="Perfil">
+          <img
+            id="fotoPerfilCabecalho"
+            width="32"
+            height="32"
+            loading="lazy"
+            decoding="async"
+            alt="Foto de perfil"
+            style="width: 32px; height: 32px; border-radius: 50%; object-fit: cover; display: none;"
+          />
+          <i id="iconeUsuarioPadraoCabecalho" aria-hidden="true">♙</i>
+        </button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="menu">
+        <nav>
+          <a href="#" class="ativo"><i aria-hidden="true">▣</i> Eventos</a>
+          <a href="#"><i aria-hidden="true">☑</i> Minhas inscrições</a>
+          <a href="#"><i aria-hidden="true">♙</i> Meus certificados</a>
+        </nav>
+        <div class="linha-menu"></div>
+      </aside>
+
+      <main class="conteudo">
+        <h1>Eventos mais recentes</h1>
+
+        <div id="lista-eventos" class="lista-eventos">
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-info">
+              <div class="skeleton-line skeleton-title"></div>
+              <div class="skeleton-line skeleton-sub"></div>
+              <div class="skeleton-line skeleton-sub"></div>
+            </div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-info">
+              <div class="skeleton-line skeleton-title"></div>
+              <div class="skeleton-line skeleton-sub"></div>
+              <div class="skeleton-line skeleton-sub"></div>
+            </div>
+          </div>
+          <div class="skeleton-card" aria-hidden="true">
+            <div class="skeleton-img"></div>
+            <div class="skeleton-info">
+              <div class="skeleton-line skeleton-title"></div>
+              <div class="skeleton-line skeleton-sub"></div>
+              <div class="skeleton-line skeleton-sub"></div>
+            </div>
+          </div>
+        </div>
+        <div class="estado-vazio" style="display: none">
+          <p>NÃO HÁ NENHUM EVENTO</p>
+        </div>
+
+        <button class="voltar-topo" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" aria-label="Voltar ao topo">
+          <i aria-hidden="true">↑</i>
+        </button>
+      </main>
+    </div>
+
+    <footer class="rodape">
+      <div class="sobre">
+        <div class="marca-rodape">
+          <picture>
+            <source type="image/webp" srcset="assets/logoif-160.webp" />
+            <img src="assets/logoif-160.webp" width="50" height="48" loading="lazy" decoding="async" alt="Logo IFCE" />
+          </picture>
+          <h3>Portal IFCE Eventos</h3>
+        </div>
+        <p>Plataforma de visualização<br />de Eventos no IFCE - Campus<br />Cedro.</p>
+      </div>
+      <div class="contato">
+        <h3>Contato</h3>
+        <p><i aria-hidden="true">✉</i> lfce31@gmail.com</p>
+        <p><i aria-hidden="true">☎</i> (88) 9 4002-8922</p>
+        <p><i aria-hidden="true">➤</i> Rua João Pessoa, 123, Cedro-CE</p>
+      </div>
+      <div class="desenvolvedores">
+        <h3>Desenvolvedores</h3>
+        <p><i aria-hidden="true">♙</i> Alisson</p>
+        <p><i aria-hidden="true">♙</i> Ana Clara</p>
+        <p><i aria-hidden="true">♙</i> João Vitor</p>
+        <p><i aria-hidden="true">♙</i> Victor Emanoel</p>
+      </div>
+    </footer>
+
+    <div id="modalPerfil" class="modal-fundo" onclick="fecharPerfilFora(event)">
+      <div class="modal-conteudo" onclick="event.stopPropagation()">
+        <button class="fechar-modal" type="button" onclick="fecharPerfil()" aria-label="Fechar">&times;</button>
+        <button class="opcao-perfil" type="button" onclick="window.location.href = 'redefinirsenha.html'">
+          <img src="assets/icons/chave.svg" class="icone-svg" alt="" />
+          <span>Alterar senha</span>
+        </button>
+        <button class="opcao-perfil" type="button" onclick="window.location.href = 'alterarfoto.html'">
+          <img src="assets/icons/usuario.svg" class="icone-svg" alt="" />
+          <span>Alterar foto de perfil</span>
+        </button>
+        <button class="opcao-perfil sair" type="button" onclick="sair()">
+          <img src="assets/icons/saida.svg" class="icone-svg" alt="" />
+          <span>Sair</span>
+        </button>
+      </div>
+    </div>
+
+    <script src="js/popup.js?v=8" defer></script>
+    <script src="js/participante.js?v=8" defer></script>
+  </body>
+</html>

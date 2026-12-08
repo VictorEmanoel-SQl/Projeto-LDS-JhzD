@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Evento - Portal IFCE Eventos</title>
+
+    <script src="js/auth-guard.js?v=8"></script>
+    <link rel="preload" href="css/base.css?v=8" as="style">
+    <link rel="stylesheet" href="css/base.css?v=8">
+    <link rel="stylesheet" href="css/criareventos.css?v=8">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <picture>
+                <source type="image/webp" srcset="assets/logo-160.webp 160w, assets/logo-320.webp 320w" sizes="48px">
+                <img src="assets/logo-160.webp" width="48" height="48" loading="lazy" decoding="async" alt="Logo IFCE">
+            </picture>
+            <h2>Portal IFCE Eventos</h2>
+        </div>
+    </header>
+
+    <main class="principal">
+        <section class="introducao">
+            <h1>Criar novo Evento</h1>
+        </section>
+
+        <form class="formulario" id="formEvento">
+            <label class="titulo-imagem">Imagem do evento:</label>
+
+            <div class="topo-formulario">
+                <div class="editor-imagem">
+                    <label class="area-imagem" for="imagem">
+                        <div class="area-recorte" id="area-recorte">
+                            <img id="preview" alt="Prévia da imagem" loading="lazy" decoding="async">
+                        </div>
+                        <input type="file" id="imagem" accept="image/jpeg,image/png,image/webp,image/gif" required>
+                    </label>
+                    <div class="controles-imagem" id="controles-imagem">
+                        <label for="zoom-imagem">Enquadramento da imagem:</label>
+                        <input type="range" id="zoom-imagem" min="1" max="2" step="0.05" value="1">
+                        <div class="botoes-posicao">
+                            <button type="button" data-mover="cima" aria-label="Mover para cima">↑</button>
+                            <button type="button" data-mover="esquerda" aria-label="Mover para a esquerda">←</button>
+                            <button type="button" data-mover="baixo" aria-label="Mover para baixo">↓</button>
+                            <button type="button" data-mover="direita" aria-label="Mover para a direita">→</button>
+                            <button type="button" id="centralizar-imagem">Centralizar</button>
+                        </div>
+                        <small>É assim que a imagem ficará no evento.</small>
+                    </div>
+                </div>
+
+                <div class="campos-principais">
+                    <div class="campo">
+                        <label for="titulo">Título do evento:</label>
+                        <input type="text" id="titulo" placeholder="Ex: São João" required>
+                    </div>
+                    <div class="campo">
+                        <label for="palestrante">Palestrante:</label>
+                        <input type="text" id="palestrante" placeholder="Ex: Lyrane" required>
+                    </div>
+                    <div class="campo">
+                        <label for="organizador">Organizador:</label>
+                        <input type="text" id="organizador" placeholder="Ex: Festejo" required>
+                    </div>
+                </div>
+            </div>
+
+            <div class="linha tres-colunas">
+                <div class="campo">
+                    <label for="data">Data:</label>
+                    <input type="date" id="data" required>
+                </div>
+                <div class="campo">
+                    <label for="inicio">Inicia:</label>
+                    <input type="time" id="inicio" required>
+                </div>
+                <div class="campo">
+                    <label for="finaliza">Finaliza:</label>
+                    <input type="time" id="finaliza" required>
+                </div>
+            </div>
+
+            <div class="linha duas-colunas">
+                <div class="campo">
+                    <label for="local">Local:</label>
+                    <input type="text" id="local" placeholder="Ex: Cantina, em frente a CCA" required>
+                </div>
+                <div class="campo">
+                    <label for="vagas">Número de vagas:</label>
+                    <input type="number" id="vagas" placeholder="Ex: 100" min="1" required>
+                </div>
+            </div>
+            <label class="aviso" for="com-atividades">
+                <input type="checkbox" id="com-atividades">
+                <span class="texto-aviso">
+                    <strong>Eventos com atividades internas</strong>
+                    <small>Cadastre diversas atividades para este evento</small>
+                </span>
+            </label>
+
+
+            <div class="botoes">
+                <button type="submit" class="btn-bounce">Criar Evento</button>
+                <button type="button" class="cancelar" id="cancelar-evento">Cancelar</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="rodape">
+        <div class="sobre">
+            <div class="logo rodape-logo">
+                <picture>
+                    <source type="image/webp" srcset="assets/logo-160.webp 160w, assets/logo-320.webp 320w" sizes="50px">
+                    <img src="assets/logo-160.webp" width="50" height="50" loading="lazy" decoding="async" alt="Logo IFCE">
+                </picture>
+                <h3>Portal IFCE Eventos</h3>
+            </div>
+            <p>Plataforma de visualização<br>de Eventos no IFCE - Campus<br>Cedro.</p>
+        </div>
+        <div class="contato">
+            <h3>Contato</h3>
+            <p><i aria-hidden="true">✉</i> lfce31@gmail.com</p>
+            <p><i aria-hidden="true">☎</i> (88) 9 4002-8922</p>
+            <p><i aria-hidden="true">➤</i> Rua João Pessoa, 123, Cedro-CE</p>
+        </div>
+        <div class="desenvolvedores">
+            <h3>Desenvolvedores</h3>
+            <p><i aria-hidden="true">♙</i> Alisson</p>
+            <p><i aria-hidden="true">♙</i> Ana Clara</p>
+            <p><i aria-hidden="true">♙</i> João Vitor</p>
+            <p><i aria-hidden="true">♙</i> Victor Emanuel</p>
+        </div>
+    </footer>
+
+    <script src="js/popup.js?v=8" defer></script>
+    <script src="js/criareventos.js?v=8" defer></script>
+</body>
+</html>

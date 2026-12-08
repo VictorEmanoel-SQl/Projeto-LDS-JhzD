@@ -1,0 +1,65 @@
+/* editareventos.css - ajustes da tela de edição de evento */
+
+.atividades-edicao {
+  max-width: 1100px;
+  margin: 35px auto 60px;
+  padding: 0 5%;
+}
+
+.titulo-atividades-edicao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.titulo-atividades-edicao h2 {
+  font-size: 26px;
+  color: var(--cor-primaria);
+}
+
+.titulo-atividades-edicao button {
+  padding: 9px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--cor-primaria);
+  color: #fff;
+  font-weight: bold;
+}
+
+.lista-atividades-edicao {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.atividade-edicao {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  background: #fff;
+  border: 1px solid var(--cor-linha);
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+
+.atividade-edicao strong {
+  display: block;
+  color: var(--cor-primaria);
+  font-size: 16px;
+}
+
+.atividade-edicao span {
+  font-size: 13px;
+  color: var(--cor-texto-secundario);
+}
+
+.atividade-edicao .sem-atividades {
+  text-align: center;
+  color: var(--cor-texto-secundario);
+  padding: 30px;
+}

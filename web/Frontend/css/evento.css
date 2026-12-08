@@ -1,0 +1,348 @@
+/* ==========================================================================
+   evento.css - layout compartilhado pelas telas de evento
+   Carregar depois de base.css e antes do CSS específico da página.
+   ========================================================================== */
+
+.pagina-evento {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.cabecalho {
+  width: 100%;
+  min-height: 64px;
+  background: var(--cor-primaria);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 4%;
+  color: var(--cor-branca);
+}
+
+.logo-titulo,
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo img,
+.logo-titulo img {
+  width: 48px;
+  height: 48px;
+  background: var(--cor-branca);
+  border-radius: 6px;
+  object-fit: contain;
+  padding: 3px;
+}
+
+.logo h2,
+.logo-titulo h2 {
+  font-size: 17px;
+  font-weight: bold;
+}
+
+.perfil {
+  width: 38px;
+  height: 38px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--cor-fundo);
+  color: var(--cor-primaria);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 19px;
+}
+
+.conteudo-evento {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  flex: 1;
+  padding: 22px 25px 60px;
+}
+
+.voltar {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--cor-primaria);
+  font-size: 26px;
+  font-weight: bold;
+  text-decoration: none;
+  margin-bottom: 18px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: var(--cor-fundo);
+  border: 2px solid var(--cor-primaria);
+  transition: all 0.2s;
+}
+
+.voltar:hover {
+  background: var(--cor-primaria);
+  color: var(--cor-branca);
+  text-decoration: none;
+}
+
+.banner-evento {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  border: 5px solid var(--cor-primaria);
+  border-radius: 18px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.25);
+}
+
+.evento-titulo {
+  font-size: 34px;
+  margin: 14px 5px 8px;
+  word-break: break-word;
+}
+
+.informacoes-evento {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
+  color: var(--cor-primaria);
+  font-size: 14px;
+  font-weight: bold;
+  padding: 0 5px;
+}
+
+.informacoes-evento span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.informacoes-evento i {
+  font-size: 17px;
+}
+
+.descricao-evento {
+  font-size: 16px;
+  line-height: 1.5;
+  margin: 20px 5px 0;
+}
+
+.secao-atividades {
+  margin-top: 34px;
+}
+
+.secao-atividades > h2,
+.titulo-atividades h2 {
+  font-size: 30px;
+  margin-bottom: 26px;
+}
+
+.titulo-atividades {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.lista-atividades {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.atividade {
+  display: grid;
+  grid-template-columns: 38% 1fr;
+  gap: 28px;
+  align-items: center;
+  padding: 0 20px;
+}
+
+.atividade > img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border: 4px solid var(--cor-primaria);
+  border-radius: 16px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.atividade-detalhes {
+  min-width: 0;
+  position: relative;
+}
+
+.atividade-detalhes h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.dados-atividade {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: var(--cor-primaria);
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.dados-atividade span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.publico {
+  font-size: 12px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.publico i {
+  margin-right: 5px;
+}
+
+.rodape-atividade {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 18px;
+}
+
+.rodape-atividade p {
+  font-size: 12px;
+  line-height: 1.35;
+  max-width: 300px;
+}
+
+.btn-evento,
+.rodape-atividade button,
+.titulo-atividades button {
+  border: 1px solid var(--cor-primaria);
+  border-radius: 8px;
+  padding: 9px 18px;
+  font-size: 12px;
+  font-weight: bold;
+  background: var(--cor-primaria);
+  color: var(--cor-branca);
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.btn-evento:hover,
+.rodape-atividade button:hover,
+.titulo-atividades button:hover {
+  background: var(--cor-primaria-escura);
+}
+
+.btn-evento.secundario,
+.rodape-atividade button.secundario {
+  background: var(--cor-branca);
+  color: var(--cor-primaria);
+}
+
+.inscrito,
+.rodape-atividade button.inscrito {
+  background: #dedede;
+  border-color: #bbb;
+  color: #555;
+}
+
+.voltar-topo {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--cor-primaria);
+  color: var(--cor-branca);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+
+.rodape {
+  width: 100%;
+  background: var(--cor-primaria);
+  color: var(--cor-branca);
+  padding: 25px 4%;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 30px;
+}
+
+.rodape h3 {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.rodape p {
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--cor-footer-texto);
+}
+
+.rodape p i {
+  margin-right: 5px;
+}
+
+.rodape .logo-rodape {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.rodape .logo-rodape img {
+  width: 43px;
+  height: 43px;
+  background: var(--cor-branca);
+  border-radius: 5px;
+  object-fit: contain;
+  padding: 3px;
+}
+
+@media (max-width: 700px) {
+  .cabecalho {
+    padding: 0 18px;
+  }
+
+  .conteudo-evento {
+    padding: 18px 16px 45px;
+  }
+
+  .banner-evento {
+    height: 190px;
+  }
+
+  .evento-titulo {
+    font-size: 28px;
+  }
+
+  .atividade {
+    grid-template-columns: 1fr;
+    padding: 0;
+    gap: 14px;
+  }
+
+  .atividade > img {
+    height: 190px;
+  }
+
+  .publico {
+    margin-top: 10px;
+  }
+
+  .rodape {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}

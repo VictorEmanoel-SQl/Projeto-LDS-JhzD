@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal IFCE Eventos</title>
+    <link rel="preload" href="css/base.css?v=8" as="style">
+    <link rel="stylesheet" href="css/base.css?v=8">
+    <link rel="stylesheet" href="css/cadastroOrg.css?v=8"> <!-- ou cadastroPart.css?v=8 -->
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <!-- =========================
+         CABEÇALHO
+    ========================== -->
+    <header class="topo">
+        <div class="logo-area">
+            <div class="logo">
+                <picture>
+                    <source type="image/webp" srcset="assets/logot-160.webp">
+                    <img src="assets/logot-160.webp" width="60" height="60" loading="lazy" decoding="async" alt="Logo IFCE">
+                </picture>
+            </div>
+            <span>Portal IFCE Eventos</span>
+        </div>
+    </header>
+
+    <!-- =========================
+         ÁREA DE CADASTRO
+    ========================== -->
+    <main class="cadastro">
+        <div class="fundo"></div>
+        <div class="conteudo">
+            <!-- SETA -->
+            <a href="escolherarea.html" class="voltar" aria-label="Voltar">‹</a>
+
+            <!-- TÍTULO -->
+            <h1>Cadastre-se</h1>
+
+            <!-- FORMULÁRIO -->
+            <form id="formCadastro">
+                <div class="formulario">
+
+                    <!-- COLUNA ESQUERDA -->
+                    <div class="lado-esquerdo">
+                        <div class="campo">
+                            <label for="nome">Nome Completo</label>
+                            <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo" required inputmode="text" maxlength="100" oninput="this.value = this.value.replace(/[^A-Za-zÀ-ÿ\s]/g, '')">
+                        </div>
+
+                        <div class="campo">
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email" placeholder="Digite seu E-mail" required>
+                        </div>
+
+                        <div class="campo">
+                            <label for="matricula">Matrícula do Siape</label>
+                            <input type="text" id="matricula" name="matricula" placeholder="Digite sua matrícula do siape" inputmode="numeric" maxlength="8" pattern="[0-9]{8}" required>
+                        </div>
+                    </div>
+
+                    <!-- COLUNA DIREITA -->
+                    <div class="lado-direito">
+                        <div class="campo">
+                            <label for="ocultar_senha">Senha</label>
+                            <div class="senha-container campo-senha">
+                                <input type="password" id="ocultar_senha" name="senha" placeholder="Digite sua senha" minlength="8" required>
+                                <button type="button" class="icone-senha mostrar-senha" id="mostrar-senha" aria-label="Mostrar senha" aria-pressed="false">
+                                    <img src="assets/icons/olhofechado.svg" width="20" height="20" loading="lazy" decoding="async" alt="">
+                                </button>
+                            </div>
+                            <ul class="senha-requisitos" id="requisitos-senha" aria-live="polite">
+                                <li class="requisito-item requisito-falta" data-regra="tamanho"><span class="requisito-icone" aria-hidden="true">✗</span> No mínimo 8 caracteres</li>
+                                <li class="requisito-item requisito-falta" data-regra="maiuscula"><span class="requisito-icone" aria-hidden="true">✗</span> Pelo menos uma letra maiúscula (A - Z)</li>
+                                <li class="requisito-item requisito-falta" data-regra="especial"><span class="requisito-icone" aria-hidden="true">✗</span> Pelo menos um caractere especial (! @ # $ % ^ &amp; * ( ) , . ? &quot; : { } | &lt;&gt;)</li>
+                                <li class="requisito-item requisito-falta" data-regra="coincidem"><span class="requisito-icone" aria-hidden="true">✗</span> As senhas digitadas coincidem</li>
+                            </ul>
+                        </div>
+
+                        <div class="campo"> 
+                            <label for="confirmar">Confirmar senha</label>
+                            <div class="senha-container campo-senha">
+                                <input type="password" id="confirmar" name="confirmar" placeholder="Digite sua senha novamente" minlength="8" required>
+                                <button type="button" class="icone-senha mostrar-senha" id="mostrar-confirmar" aria-label="Mostrar senha" aria-pressed="false">
+                                    <img src="assets/icons/olhofechado.svg" width="20" height="20" loading="lazy" decoding="async" alt="">
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="campo_data">
+                            <label>Data de Nascimento</label>
+                            <div class="data-container">
+                                <input type="text" id="dia" name="dia" placeholder="DD" inputmode="numeric" maxlength="2" pattern="[0-9]{2}" required>
+                                <input type="text" id="mes" name="mes" placeholder="MM" inputmode="numeric" maxlength="2" pattern="[0-9]{2}" required>
+                                <input type="number" id="ano" name="ano" placeholder="YYYY" min="1900" max="2020" inputmode="numeric" maxlength="4" required> 
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- BOTÃO -->
+                <div class="botao-container">
+                    <button type="submit" class="btn-entrar">Entrar</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <!-- SCRIPTS SEPARADOS -->
+    <script src="js/popup.js?v=8" defer></script>
+    <script src="js/backendcadastro.js?v=8" defer></script>
+    <script src="js/cadastro.js?v=8" defer></script>
+</body>
+</html>

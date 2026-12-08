@@ -1,0 +1,26 @@
+/* evento-atividades.css - ajustes específicos da tela de evento com atividades */
+
+#ver-detalhes {
+  display: inline-block;
+}
+
+.atividade-detalhes .publico {
+  position: absolute;
+  right: 0;
+  top: 46px;
+}
+
+.estado-vazio-atividades {
+  background: var(--cor-branca);
+  border: 1px solid var(--cor-primaria);
+  border-radius: var(--raio-padrao);
+  padding: 25px;
+  text-align: center;
+  color: var(--cor-texto-secundario);
+}
+
+@media (max-width: 700px) {
+  .atividade-detalhes .publico {
+    position: static;
+  }
+}

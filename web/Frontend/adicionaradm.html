@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adicionar Administrador - Portal IFCE Eventos</title>
+    <link rel="stylesheet" href="css/base.css?v=8">
+    <link rel="stylesheet" href="css/adicionaradm.css?v=8">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+
+    <header class="cabecalho">
+        <img src="assets/logo-160.webp" alt="Logo IFCE">
+        <h1>Portal IFCE Eventos</h1>
+    </header>
+
+    <main class="pagina">
+
+        <button class="voltar" onclick="history.back()">
+            Voltar
+        </button>
+
+        <section class="card">
+
+            <div class="card-topo">
+                <div class="icone">♙<span>+</span></div>
+
+                <div>
+                    <h2>Adicionar novo administrador</h2>
+                    <p>
+                        Este cadastro só pode ser feito por<br>
+                        um administrador já existente.
+                    </p>
+                </div>
+            </div>
+
+            <form class="formulario" id="formAdicionarAdm">
+
+                <div class="campo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome"
+                    placeholder="Digite o nome do novo administrador" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Email institucional</label>
+                    <input type="email" id="email"
+                    placeholder="exemplo@ifce.edu.br" required>
+                </div>
+
+                <div class="campo">
+                    <label for="senha">Senha</label>
+                    <input type="password" id="senha"
+                    placeholder="Crie uma senha segura" required>
+                </div>
+
+                <div class="campo">
+                    <label for="confirmar">Confirmar senha</label>
+                    <input type="password" id="confirmar"
+                    placeholder="Confirme a senha" required>
+                </div>
+
+                <div class="campo">
+                    <label for="matricula">Matrícula SIAPE</label>
+                    <input type="text" id="matricula"
+                    placeholder="Digite a matrícula" required>
+                </div>
+
+                <div class="campo">
+                    <label for="data_nascimento">Data de nascimento</label>
+                    <input type="date" id="data_nascimento" required>
+                </div>
+
+                <div class="campo">
+                    <label for="nivel">Nível de acesso</label>
+                    <select id="nivel" required>
+                        <option value="organizador">Organizador (cria e edita eventos)</option>
+                        <option value="admin">Administrador (pode excluir eventos e promover organizadores)</option>
+                    </select>
+                </div>
+
+                <div class="linha"></div>
+
+                <div class="botoes">
+                    <button type="button" class="cancelar"
+                    onclick="history.back()">Cancelar</button>
+
+                    <button type="submit" class="adicionar">
+                        Adicionar
+                    </button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <script src="js/auth-guard.js?v=8"></script>
+    <script src="js/popup.js?v=8" defer></script>
+    <script src="js/adicionaradm.js?v=8" defer></script>
+</body>
+</html>

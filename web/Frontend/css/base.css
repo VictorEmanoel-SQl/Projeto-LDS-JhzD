@@ -1,0 +1,502 @@
+/* ==========================================================================
+   base.css — reset, variáveis e componentes compartilhados
+   Deve ser o primeiro CSS carregado em todas as páginas.
+   ========================================================================== */
+
+:root {
+  --cor-primaria: #176b1d;
+  --cor-primaria-escura: #125218;
+  --cor-primaria-clara: #23852a;
+  --cor-linha: #2d8b31;
+
+  --cor-fundo: #ffffdc;
+  --cor-campo: #d4d4d4;
+  --cor-campo-foco: #eeeeee;
+
+  --cor-texto: #111111;
+  --cor-texto-secundario: #5f6368;
+  --cor-placeholder: #595959;
+  --cor-branca: #ffffff;
+
+  --cor-footer-texto: #d5e5d6;
+  --cor-footer-bottom: #bdd2bf;
+
+  --raio-padrao: 12px;
+  --transicao-padrao: 200ms ease;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+:where(a, button, input, textarea, select):focus-visible {
+  outline: 3px solid #0b4d10;
+  outline-offset: 3px;
+}
+
+/* ---------- Skeleton loading ---------- */
+@keyframes skeleton-pulse {
+  0% { opacity: 1; }
+  50% { opacity: 0.45; }
+  100% { opacity: 1; }
+}
+
+.skeleton-card {
+  display: flex;
+  gap: 16px;
+  background: #f1f1e6;
+  border: 1px solid #e4e4d4;
+  border-radius: var(--raio-padrao);
+  padding: 14px;
+  margin-bottom: 16px;
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-img {
+  width: 120px;
+  height: 110px;
+  flex: none;
+  border-radius: 8px;
+  background: #dcdcc9;
+}
+
+.skeleton-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 4px;
+}
+
+.skeleton-line {
+  height: 12px;
+  border-radius: 6px;
+  background: #dcdcc9;
+}
+
+.skeleton-title {
+  height: 18px;
+  width: 55%;
+}
+
+.skeleton-sub {
+  width: 85%;
+}
+
+.skeleton-sub:last-child {
+  width: 60%;
+}
+
+/* ---------- Feedback de ações ---------- */
+.card-pendente {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+  padding: 12px 16px;
+  border: 1px dashed var(--cor-linha);
+  border-radius: var(--raio-padrao);
+  background: rgba(23, 107, 29, 0.06);
+  color: var(--cor-primaria-escura);
+  font-size: 14px;
+}
+
+.spinner {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  border: 2px solid rgba(23, 107, 29, 0.25);
+  border-top-color: var(--cor-primaria);
+  border-radius: 50%;
+  animation: spinner-girar 0.8s linear infinite;
+}
+
+@keyframes spinner-girar {
+  to { transform: rotate(360deg); }
+}
+
+.btn-recarregar {
+  margin-top: 12px;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.btn-bounce:active {
+  transform: scale(0.96);
+  transition: transform 0.1s;
+}
+
+/* ---------- Descrição longa: 3 linhas + "Ler mais" ---------- */
+.descricao-limitada {
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  overflow: hidden;
+}
+
+.descricao-limitada.descricao-aberta {
+  display: block;
+  overflow: visible;
+}
+
+.ler-mais {
+  display: inline-block;
+  margin-top: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--cor-primaria);
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.ler-mais:hover {
+  color: var(--cor-primaria-escura);
+}
+
+/* Menu de perfil: texto maior e fundo desfocado atrás do modal */
+.modal-fundo {
+  backdrop-filter: blur(5px) !important;
+  -webkit-backdrop-filter: blur(5px) !important;
+  background-color: rgba(0, 0, 0, 0.25) !important;
+}
+
+.opcao-perfil {
+  font-size: 18px !important;
+  font-weight: 500 !important;
+}
+
+.opcao-perfil.sair {
+  color: #c52b2b !important;
+  font-size: 20px !important;
+  font-weight: bold !important;
+}
+
+.opcao-perfil.sair i {
+  color: #c52b2b !important;
+}
+
+/* Ícones do menu de perfil: tamanho fixo, mesmo se o SVG tiver
+   atributos width/height grandes (ex.: 800px). */
+.opcao-perfil img.icone-svg,
+.modal-conteudo img.icone-svg,
+.icone-svg {
+  width: 20px !important;
+  height: 20px !important;
+  max-width: 20px !important;
+  max-height: 20px !important;
+  flex: 0 0 20px !important;
+  object-fit: contain;
+}
+
+/* Botão de perfil no cabeçalho com ícone maior e consistente. */
+.cabecalho .perfil {
+  font-size: 28px !important;
+}
+
+/* Foto de perfil no cabeçalho sempre dentro do círculo. */
+.perfil img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  max-height: 100% !important;
+  border-radius: 50% !important;
+  object-fit: cover;
+}
+
+/* Solicitações de criação de evento (dashboard do administrador) */
+.solicitacao-card .justificativa {
+  width: 100%;
+  max-width: 420px;
+  margin-top: 8px;
+  padding: 7px 10px;
+  border: 1px solid var(--cor-linha);
+  border-radius: 7px;
+  font-size: 13px;
+}
+
+.solicitacao-botoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.solicitacao-botoes button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--cor-primaria);
+  color: var(--cor-branca);
+  font-weight: bold;
+}
+
+.solicitacao-botoes button.secundario {
+  background: #fff;
+  color: #b51f1f;
+  border: 1px solid #c52b2b;
+}
+
+/* Link de acesso às telas de evento a partir dos cards dos dashboards */
+.card-acao {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: var(--cor-primaria);
+  color: var(--cor-branca);
+  font-size: 13px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.card-acao:hover {
+  background: var(--cor-primaria-escura);
+}
+
+/* ---------- Paginação ---------- */
+.paginacao {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin: 24px 0;
+}
+
+.paginacao button {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--cor-primaria);
+  color: #fff;
+}
+
+.paginacao span {
+  color: var(--cor-texto-secundario);
+  font-size: 14px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .skeleton-card,
+  .spinner { animation: none; }
+  .btn-bounce:active { transform: none; }
+  .popup-modal { animation: none; }
+}
+
+/* ==========================================================================
+   Pop-ups / modais (substituição de alert() e confirm())
+   ========================================================================== */
+.popup-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 999999; /* Acima de qualquer cabeçalho ou modal de perfil */
+  background: rgba(0, 0, 0, 0.55);
+  backdrop-filter: blur(3px);
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.popup-overlay.popup-aberto {
+  display: flex;
+}
+
+.popup-modal {
+  position: relative;
+  width: min(440px, 92vw);
+  max-height: 88vh;
+  overflow-y: auto;
+  background: var(--cor-branca);
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  padding: 32px 28px 26px;
+  text-align: center;
+  border: 2px solid rgba(23, 107, 29, 0.2);
+  animation: popup-aparecer 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.popup-modal.popup-clicavel {
+  cursor: pointer;
+}
+
+@keyframes popup-aparecer {
+  from {
+    opacity: 0;
+    transform: scale(0.9) translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.popup-icone {
+  width: 60px;
+  height: 60px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.popup-success .popup-icone {
+  background: #e6f6e8;
+  color: #176b1d;
+  border: 2px solid #176b1d;
+}
+
+.popup-error .popup-icone {
+  background: #fdeaea;
+  color: #b3261e;
+  border: 2px solid #b3261e;
+}
+
+.popup-alert .popup-icone {
+  background: #fff6e0;
+  color: #b26a00;
+  border: 2px solid #e09b2d;
+}
+
+.popup-confirm .popup-icone {
+  background: #e6f6e8;
+  color: #176b1d;
+  border: 2px solid #176b1d;
+}
+
+.popup-modal h3 {
+  margin: 0 0 10px;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--cor-texto);
+}
+
+.popup-mensagem {
+  margin: 0 0 26px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--cor-texto-secundario);
+  text-align: center;
+}
+
+.popup-botoes {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.popup-btn {
+  border: 0;
+  border-radius: 12px;
+  padding: 12px 26px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  min-width: 130px;
+  transition: transform 0.15s ease, background-color 0.2s ease;
+}
+
+.popup-btn-ok {
+  background: var(--cor-primaria);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(23, 107, 29, 0.3);
+}
+
+.popup-btn-ok:hover {
+  background: var(--cor-primaria-escura);
+  transform: translateY(-1px);
+}
+
+.popup-error .popup-btn-ok {
+  background: #b3261e;
+  box-shadow: 0 4px 12px rgba(179, 38, 30, 0.3);
+}
+
+.popup-error .popup-btn-ok:hover {
+  background: #8c1d18;
+}
+
+.popup-btn-cancel {
+  background: #e9eee9;
+  color: var(--cor-texto);
+}
+
+.popup-btn-cancel:hover {
+  background: #d8e2d8;
+}
+
+.popup-fechar {
+  position: absolute;
+  top: 12px;
+  right: 14px;
+  border: 0;
+  background: transparent;
+  font-size: 26px;
+  line-height: 1;
+  color: var(--cor-texto-secundario);
+  cursor: pointer;
+  padding: 2px 6px;
+}
+
+.popup-fechar:hover {
+  color: var(--cor-texto);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .popup-modal {
+    animation: none;
+  }
+}

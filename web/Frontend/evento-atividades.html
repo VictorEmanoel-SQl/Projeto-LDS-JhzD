@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Evento e Atividades - Portal IFCE Eventos</title>
+
+  <script src="js/auth-guard.js?v=8"></script>
+  <link rel="preload" href="css/base.css?v=8" as="style">
+  <link rel="stylesheet" href="css/base.css?v=8">
+  <link rel="stylesheet" href="css/evento.css?v=8">
+  <link rel="stylesheet" href="css/evento-atividades.css?v=8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <div class="pagina-evento">
+
+    <header class="cabecalho">
+      <div class="logo-titulo">
+        <picture>
+          <source type="image/webp" srcset="assets/logo-160.webp 160w, assets/logo-320.webp 320w" sizes="48px">
+          <img src="assets/logo-160.webp" width="48" height="48" loading="lazy" decoding="async" alt="Logo IFCE">
+        </picture>
+        <h2>Portal IFCE Eventos</h2>
+      </div>
+      <div class="perfil" aria-label="Perfil"><i class="fa-regular fa-user" aria-hidden="true"></i></div>
+    </header>
+
+    <main class="conteudo-evento">
+      <button type="button" class="voltar" id="voltar">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i> Voltar
+      </button>
+
+      <section class="evento">
+        <img class="banner-evento" id="banner-evento" src="assets/fundo-800.webp" alt="Banner do evento">
+
+        <h1 class="evento-titulo" id="titulo-evento">—</h1>
+
+        <div class="informacoes-evento">
+          <span><i class="fa-regular fa-calendar" aria-hidden="true"></i><span id="data-evento"></span></span>
+          <span><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span id="local-evento"></span></span>
+        </div>
+
+        <p style="margin-top: 14px;">
+          <a class="btn-evento secundario" id="ver-detalhes" href="#">Ver detalhes do evento</a>
+        </p>
+      </section>
+
+      <section class="secao-atividades">
+        <h2>Atividades do evento</h2>
+        <div class="lista-atividades" id="lista-atividades"></div>
+      </section>
+
+      <a href="#top" class="voltar-topo" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </a>
+    </main>
+
+    <footer class="rodape">
+      <div class="sobre">
+        <div class="logo-rodape">
+          <img src="assets/logo-160.webp" alt="Logo IFCE">
+          <h3>Portal IFCE Eventos</h3>
+        </div>
+        <p>Plataforma de visualização<br>de Eventos no IFCE - Campus<br>Cedro.</p>
+      </div>
+      <div class="contato">
+        <h3>Contato</h3>
+        <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> Ifce31@gmail.com</p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> (88) 9 9999-9999</p>
+        <p><i class="fa-solid fa-location-arrow" aria-hidden="true"></i> Rua João Pessoa, 123, Cedro-CE</p>
+      </div>
+      <div class="desenvolvedores">
+        <h3>Desenvolvedores</h3>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> Alisson</p>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> Ana Clara</p>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> João Vitor</p>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> Victor Emanuel</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/popup.js?v=8" defer></script>
+  <script src="js/evento-comum.js?v=8" defer></script>
+  <script src="js/evento-atividades.js?v=8" defer></script>
+</body>
+</html>

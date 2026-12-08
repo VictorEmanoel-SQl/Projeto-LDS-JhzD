@@ -1,0 +1,734 @@
+/* =========================
+   CONFIGURAÇÕES GERAIS
+========================= */
+
+body {
+    min-height: 100vh;
+    min-height: 100svh;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.5;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+}
+
+/* =========================
+   PÁGINA PRINCIPAL
+========================= */
+
+.pagina {
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    grid-template-columns: minmax(270px, 27%) minmax(0, 1fr);
+}
+
+
+/* =========================
+   LADO ESQUERDO
+========================= */
+
+.lado-esquerdo {
+    padding: 40px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+/* Logo */
+
+.logo {
+    width: 120px;
+    height: 150px;
+    margin-bottom: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Título */
+
+.lado-esquerdo h2 {
+    font-size: 2rem;
+    line-height: 1.05;
+    text-align: center;
+    font-weight: 700;
+}
+
+/* Linha */
+
+.linha {
+    width: min(260px, 85%);
+    height: 3px;
+    margin: 18px 0 10px;
+    background-color: var(--cor-linha);
+}
+
+/* Ceará */
+
+.lado-esquerdo p {
+    margin-bottom: 10px;
+    font-size: 1.875rem;
+}
+
+/* Campus */
+
+.lado-esquerdo span {
+    font-size: 1.875rem;
+    line-height: 1.2;
+    text-align: center;
+}
+
+.lado-esquerdo :where(a, button):focus-visible {
+    outline-color: #ffd54f;
+}
+
+
+/* =========================
+   LADO DIREITO
+========================= */
+
+.lado-direito {
+    min-width: 0;
+    position: relative;
+    background-color: var(--cor-fundo);
+}
+
+
+/* =========================
+   LOGO SUPERIOR
+========================= */
+
+.logo-superior {
+    position: absolute;
+    top: 35px;
+    right: 70px;
+    width: 75px;
+    height: 75px;
+}
+
+.logo-superior img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* =========================
+   LOGIN
+========================= */
+
+.login {
+    width: min(calc(100% - 48px), 800px);
+    margin-inline: auto;
+    padding-block: 115px 60px;
+}
+
+
+/* =========================
+   TÍTULO
+========================= */
+
+.titulo-login {
+    margin-bottom: 60px;
+}
+
+.titulo-login h1 {
+    margin-bottom: 10px;
+    font-size: clamp(2.625rem, 5vw, 3.625rem);
+    line-height: 1.15;
+    color: #000000;
+}
+
+.titulo-login p {
+    font-size: 1.25rem;
+    color: var(--cor-texto-secundario);
+}
+
+
+/* =========================
+   GRUPOS DOS CAMPOS
+========================= */
+
+.grupo-campo {
+    margin-bottom: 28px;
+}
+
+/* Labels */
+
+.login label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--cor-texto);
+}
+
+/* Inputs */
+
+.login input {
+    width: 100%;
+    min-height: 67px;
+    padding: 0 25px;
+    border: 2px solid transparent;
+    border-radius: var(--raio-padrao);
+    background-color: var(--cor-campo);
+    color: var(--cor-texto);
+    font-size: 1.125rem;
+    transition:
+        background-color var(--transicao-padrao),
+        border-color var(--transicao-padrao),
+        box-shadow var(--transicao-padrao);
+}
+
+/* Placeholder */
+
+.login input::placeholder {
+    color: var(--cor-placeholder);
+    opacity: 1;
+}
+
+/* Foco */
+
+.login input:focus {
+    border-color: var(--cor-primaria);
+    outline: none;
+    background-color: var(--cor-campo-foco);
+}
+
+.login input:focus-visible {
+    outline: 3px solid #0b4d10;
+    outline-offset: 2px;
+}
+
+
+/* =========================
+   SENHA
+========================= */
+
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha input {
+    padding-right: 68px;
+}
+
+/* Ícone */
+
+.campo-senha {
+    position: relative;
+}
+
+.campo-senha input {
+    padding-right: 50px;
+}
+
+.icone-senha {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+
+    width: 35px;
+    height: 35px;
+
+    padding: 0;
+    border: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    transform: translateY(-50%);
+
+    background: transparent;
+    cursor: pointer;
+}
+
+.icone-senha img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+.icone-senha:hover {
+    opacity: 0.7;
+}
+/* =========================
+   RECUPERAÇÃO
+========================= */
+
+.recuperacao {
+    margin-top: -10px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.recuperacao a {
+    color: #555555;
+    text-decoration: none;
+    font-size: 1.125rem;
+    transition: color var(--transicao-padrao);
+}
+
+.recuperacao a:hover {
+    color: var(--cor-primaria);
+    text-decoration: underline;
+}
+
+
+/* =========================
+   BOTÕES
+========================= */
+
+.botoes {
+    margin-top: 55px;
+    display: flex;
+    gap: 25px;
+}
+
+.botoes button {
+    flex: 1;
+    min-height: 65px;
+    padding: 10px 18px;
+    border: 2px solid transparent;
+    border-radius: var(--raio-padrao);
+    font-size: 1.375rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition:
+        background-color var(--transicao-padrao),
+        border-color var(--transicao-padrao),
+        color var(--transicao-padrao),
+        transform 100ms ease;
+}
+
+/* Criar conta */
+
+.botoes .btn-criar {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+.botoes .btn-criar:hover {
+    background-color: var(--cor-primaria-escura);
+}
+
+/* Entrar */
+
+.botoes .btn-entrar {
+    background-color: var(--cor-primaria);
+    color: var(--cor-branca);
+}
+
+.botoes .btn-entrar:hover {
+    background-color: var(--cor-primaria-escura);
+}
+
+.botoes button:active {
+    transform: scale(0.98);
+}
+
+.botoes button:disabled {
+    opacity: 0.65;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.footer {
+    width: 100%;
+    background-color: var(--cor-primaria-escura);
+    color: var(--cor-branca);
+}
+
+.footer :where(a, button):focus-visible {
+    outline-color: #ffd54f;
+}
+
+
+/* =========================
+   ÁREA PRINCIPAL DO FOOTER
+========================= */
+
+.footer-conteudo {
+    max-width: 1250px;
+    margin-inline: auto;
+    padding: 45px 50px;
+    display: grid;
+    grid-template-columns: 1.6fr 1px 1fr 1px 1fr;
+    align-items: center;
+    gap: 45px;
+}
+
+
+/* =========================
+   SEÇÕES
+========================= */
+
+.footer-secao {
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+/* =========================
+   INSTITUCIONAL
+========================= */
+
+.footer-institucional {
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-logo {
+    width: 72px;
+    height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.footer-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+
+/* =========================
+   TEXTOS DO FOOTER
+========================= */
+
+.footer-secao h3 {
+    margin-bottom: 10px;
+    color: var(--cor-branca);
+    font-size: 1.125rem;
+    font-weight: 600;
+}
+
+.footer-secao p {
+    color: var(--cor-footer-texto);
+    font-size: 0.875rem;
+    line-height: 1.7;
+}
+
+
+/* =========================
+   NAVEGAÇÃO
+========================= */
+
+.footer-navegacao nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.footer-navegacao a {
+    width: fit-content;
+    color: var(--cor-footer-texto);
+    text-decoration: none;
+    font-size: 0.875rem;
+    transition:
+        color var(--transicao-padrao),
+        transform var(--transicao-padrao);
+}
+
+.footer-navegacao a:hover {
+    color: var(--cor-branca);
+    transform: translateX(4px);
+}
+
+
+/* =========================
+   DIVISORES
+========================= */
+
+.footer-divisor {
+    width: 1px;
+    height: 95px;
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+
+/* =========================
+   PARTE INFERIOR
+========================= */
+
+.footer-bottom {
+    max-width: 1250px;
+    margin-inline: auto;
+    padding: 18px 50px;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: var(--cor-footer-bottom);
+    font-size: 0.75rem;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+    /* Página */
+
+    .pagina {
+        min-height: auto;
+        display: flex;
+        flex-direction: column;
+    }
+
+    /* Lado esquerdo */
+
+    .lado-esquerdo {
+        width: 100%;
+        min-height: 300px;
+        padding: 30px 24px;
+    }
+
+    .lado-esquerdo .logo {
+        width: 80px;
+        height: 90px;
+    }
+
+    .lado-esquerdo h2 {
+        font-size: 1.5625rem;
+    }
+
+    .lado-esquerdo p,
+    .lado-esquerdo span {
+        font-size: 1.25rem;
+    }
+
+    .linha {
+        width: min(200px, 80%);
+    }
+
+    /* Lado direito */
+
+    .lado-direito {
+        width: 100%;
+        min-height: auto;
+        padding-bottom: 70px;
+    }
+
+    /* Login */
+
+    .login {
+        width: min(calc(100% - 48px), 800px);
+        padding-block: 100px 0;
+    }
+
+    .logo-superior {
+        top: 25px;
+        right: 25px;
+        width: 55px;
+        height: 55px;
+    }
+
+    .titulo-login {
+        margin-bottom: 48px;
+    }
+
+    .titulo-login h1 {
+        font-size: 2.625rem;
+    }
+
+    .titulo-login p {
+        font-size: 1rem;
+    }
+
+    .login label {
+        font-size: 1.3125rem;
+    }
+
+    .login input {
+        min-height: 58px;
+        font-size: 1rem;
+    }
+
+    /* Botões */
+
+    .botoes {
+        margin-top: 45px;
+        gap: 15px;
+    }
+
+    .botoes button {
+        min-height: 58px;
+        font-size: 1.125rem;
+    }
+
+    /* Footer */
+
+    .footer-conteudo {
+        padding: 40px 30px;
+        grid-template-columns: 1fr;
+        gap: 28px;
+        text-align: center;
+    }
+
+    .footer-institucional {
+        justify-content: center;
+    }
+
+    .footer-secao {
+        min-height: auto;
+        align-items: center;
+    }
+
+    .footer-divisor {
+        width: 80%;
+        height: 1px;
+        margin-inline: auto;
+    }
+
+    .footer-navegacao nav {
+        align-items: center;
+    }
+
+    .footer-bottom {
+        padding: 18px 25px;
+        flex-direction: column;
+        justify-content: center;
+        gap: 6px;
+        text-align: center;
+    }
+}
+
+
+/* =========================
+   TELAS MUITO PEQUENAS
+========================= */
+
+@media (max-width: 500px) {
+    .lado-direito {
+        padding-bottom: 50px;
+    }
+
+    .login {
+        width: min(calc(100% - 32px), 800px);
+        padding-top: 90px;
+    }
+
+    .logo-superior {
+        top: 20px;
+        right: 16px;
+        width: 50px;
+        height: 50px;
+    }
+
+    .titulo-login {
+        margin-bottom: 40px;
+    }
+
+    .titulo-login h1 {
+        font-size: 2.25rem;
+    }
+
+    .grupo-campo {
+        margin-bottom: 24px;
+    }
+
+    .login label {
+        font-size: 1.125rem;
+    }
+
+    .login input {
+        min-height: 54px;
+        padding-inline: 18px;
+    }
+
+    .campo-senha input {
+        padding-right: 62px;
+    }
+
+    .recuperacao a {
+        font-size: 1rem;
+    }
+
+    .botoes {
+        margin-top: 40px;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+    }
+
+    .botoes button {
+        flex: none;
+        width: 100%;
+        min-height: 52px;
+    }
+
+    .footer-conteudo {
+        padding: 35px 20px;
+        gap: 25px;
+    }
+
+    .footer-institucional {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .footer-logo {
+        width: 65px;
+        height: 65px;
+    }
+
+    .footer-secao h3 {
+        font-size: 1.0625rem;
+    }
+
+    .footer-secao p,
+    .footer-navegacao a {
+        font-size: 0.8125rem;
+    }
+
+    .footer-bottom {
+        padding: 16px 20px;
+    }
+}
+
+
+/* =========================
+   ACESSIBILIDADE: MENOS MOVIMENTO
+========================= */
+
+@media (prefers-reduced-motion: reduce) {
+    .login input,
+    .icone-senha,
+    .recuperacao a,
+    .botoes button,
+    .footer-navegacao a {
+        transition: none;
+    }
+
+    .botoes button:active,
+    .footer-navegacao a:hover {
+        transform: none;
+    }
+}

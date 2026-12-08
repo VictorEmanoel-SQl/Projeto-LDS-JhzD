@@ -1,0 +1,473 @@
+/* =========================
+   BODY
+========================= */
+
+body {
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffd8;
+    color: #1f5f22;
+}
+
+
+/* =========================
+   CABEÇALHO
+========================= */
+
+.cabecalho {
+    width: 100%;
+    height: 150px;
+    background-color: #17651c;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 95px;
+}
+
+
+/* LOGO + NOME */
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.logo-area img {
+    width: 75px;
+    height: 75px;
+
+    object-fit: contain;
+
+    background-color: white;
+    border-radius: 9px;
+}
+
+.logo-area span {
+    color: #eeeeee;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+
+/* =========================
+   ÁREA PRINCIPAL
+========================= */
+
+.principal {
+    width: 100%;
+    min-height: calc(100vh - 150px);
+
+    position: relative;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 90px 20px;
+}
+
+
+/* =========================
+   LINK ENTRAR
+========================= */
+
+.login {
+    position: absolute;
+
+    top: 78px;
+    right: 10%;
+
+    font-size: 20px;
+    color: #3d683e;
+}
+
+.login a {
+    color: #315f34;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login a:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================
+   CARD
+========================= */
+
+.card-cadastro {
+    width: 850px;
+    min-height: 900px;
+
+    background-color: #17651c;
+
+    border-radius: 35px;
+
+    padding: 75px 55px 60px;
+
+    color: white;
+}
+
+
+/* =========================
+   TÍTULO
+========================= */
+
+.card-cadastro h1 {
+    text-align: center;
+
+    font-size: 48px;
+    font-weight: bold;
+
+    margin-bottom: 22px;
+}
+
+
+/* DESCRIÇÃO */
+
+.descricao {
+    text-align: center;
+
+    font-size: 22px;
+    line-height: 1.3;
+
+    margin-bottom: 80px;
+
+    color: #eeeeee;
+}
+
+
+/* =========================
+   OPÇÕES
+========================= */
+
+.opcao {
+    width: 100%;
+    min-height: 155px;
+
+    display: flex;
+    align-items: center;
+
+    background-color: #ffffd8;
+
+    border: 2px solid #111;
+    border-radius: 23px;
+
+    padding: 25px 30px;
+
+    margin-bottom: 25px;
+
+    cursor: pointer;
+
+    color: #111;
+
+    transition: 0.2s;
+}
+
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.opcao:hover {
+    transform: scale(1.01);
+}
+
+
+/* =========================
+   ÍCONE
+========================= */
+
+.icone {
+    width: 95px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin-right: 20px;
+}
+
+.icone span {
+    font-size: 58px;
+    color: #17651c;
+}
+
+
+/* =========================
+   TEXTO DA OPÇÃO
+========================= */
+
+.texto-opcao {
+    flex: 1;
+}
+
+.texto-opcao h2 {
+    font-size: 21px;
+
+    margin-bottom: 8px;
+
+    color: #111;
+}
+
+.texto-opcao p {
+    font-size: 19px;
+
+    line-height: 1.35;
+
+    color: #111;
+}
+
+
+/* =========================
+   RADIO
+========================= */
+
+.opcao input[type="radio"] {
+    appearance: none;
+
+    width: 32px;
+    height: 32px;
+
+    border: 3px solid #17651c;
+
+    border-radius: 50%;
+
+    margin-left: 20px;
+
+    cursor: pointer;
+}
+
+
+/* RADIO SELECIONADO */
+
+.opcao input[type="radio"]:checked {
+    background-color: #17651c;
+
+    box-shadow: inset 0 0 0 6px #ffffd8;
+}
+
+
+/* =========================
+   LINHA
+========================= */
+
+.linha {
+    width: 100%;
+    height: 3px;
+
+    background-color: #ffffd8;
+
+    margin: 65px 0 55px;
+}
+
+
+/* =========================
+   BOTÕES
+========================= */
+
+.botoes {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 30px;
+
+    padding: 0 25px;
+}
+
+
+.botoes button {
+    width: 290px;
+    height: 68px;
+
+    border: none;
+    border-radius: 13px;
+
+    background-color: #ffffd8;
+
+    color: #17651c;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.botoes button:hover {
+    transform: translateY(-2px);
+
+    background-color: #f5f5c9;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+
+    .cabecalho {
+        height: 120px;
+        padding: 0 40px;
+    }
+
+    .logo-area img {
+        width: 65px;
+        height: 65px;
+    }
+
+    .logo-area span {
+        font-size: 21px;
+    }
+
+    .principal {
+        padding-top: 100px;
+    }
+
+    .login {
+        right: 6%;
+        top: 35px;
+        font-size: 17px;
+    }
+
+    .card-cadastro {
+        width: 95%;
+        min-height: auto;
+        padding: 55px 35px 45px;
+    }
+
+    .card-cadastro h1 {
+        font-size: 40px;
+    }
+
+    .descricao {
+        font-size: 19px;
+        margin-bottom: 50px;
+    }
+}
+
+
+/* =========================
+   CELULAR
+========================= */
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        height: 100px;
+        padding: 0 20px;
+    }
+
+    .logo-area {
+        gap: 12px;
+    }
+
+    .logo-area img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .logo-area span {
+        font-size: 17px;
+    }
+
+
+    .principal {
+        min-height: calc(100vh - 100px);
+
+        padding: 100px 12px 30px;
+    }
+
+
+    .login {
+        top: 30px;
+        right: 20px;
+
+        font-size: 15px;
+    }
+
+
+    .card-cadastro {
+        width: 100%;
+
+        border-radius: 25px;
+
+        padding: 40px 18px;
+    }
+
+
+    .card-cadastro h1 {
+        font-size: 34px;
+    }
+
+
+    .descricao {
+        font-size: 17px;
+
+        margin-bottom: 35px;
+    }
+
+
+    .opcao {
+        min-height: 130px;
+
+        padding: 18px 14px;
+
+        border-radius: 18px;
+    }
+
+
+    .icone {
+        width: 55px;
+
+        margin-right: 10px;
+    }
+
+
+    .icone span {
+        font-size: 40px;
+    }
+
+
+    .texto-opcao h2 {
+        font-size: 16px;
+    }
+
+
+    .texto-opcao p {
+        font-size: 14px;
+    }
+
+
+    .opcao input[type="radio"] {
+        width: 25px;
+        height: 25px;
+
+        margin-left: 8px;
+    }
+
+
+    .linha {
+        margin: 40px 0;
+    }
+
+
+    .botoes {
+        flex-direction: column;
+
+        padding: 0;
+
+        gap: 15px;
+    }
+
+
+    .botoes button {
+        width: 100%;
+        height: 58px;
+    }
+}

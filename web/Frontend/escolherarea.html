@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Criar Conta - Portal IFCE Eventos</title>
+    <link rel="preload" href="css/base.css?v=8" as="style">
+    <link rel="stylesheet" href="css/base.css?v=8">
+    <link rel="stylesheet" href="css/escolherarea.css?v=8">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header class="cabecalho">
+        <div class="logo-area">
+            <picture>
+                <source type="image/webp" srcset="assets/logot-160.webp">
+                <img src="assets/logot-160.webp" width="60" height="60" loading="lazy" decoding="async" alt="Logo IFCE">
+            </picture>
+            <span>Portal IFCE Eventos</span>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="principal">
+
+        <!-- CARD DE CADASTRO -->
+        <section class="card-cadastro">
+
+            <h1>Criar Conta</h1>
+
+            <p class="descricao">
+                Primeiro, selecione qual o tipo de usuário você<br>
+                deseja ser no sistema.
+            </p>
+
+            <!-- PARTICIPANTE -->
+             
+            <label class="opcao">
+                <div class="icone">
+                    <span>♙</span>
+                </div>
+                <div class="texto-opcao">
+                    <h2>Participante</h2>
+                    <p>
+                        Inscreva - se em eventos, acompanhe<br>
+                        suas atividades e emita seus certificados.
+                    </p>
+                </div>
+                <input type="radio" name="tipoUsuario" value="participante" id="radioParticipante">
+            </label>
+
+            <!-- PROFESSOR / ORGANIZADOR -->
+            <label class="opcao">
+                <div class="icone">
+                    <span>♙</span>
+                </div>
+                <div class="texto-opcao">
+                    <h2>Professor(a)/Organizador(a)</h2>
+                    <p>
+                        Crie e gerencie eventos, faça inscrições,<br>
+                        veja presenças e emita certificados.
+                    </p>
+                </div>
+                <input type="radio" name="tipoUsuario" value="organizador" id="radioOrganizador">
+            </label>
+
+            <!-- LINHA -->
+            <div class="linha"></div>
+
+            <!-- BOTÕES -->
+            <div class="botoes">
+                <button class="btn-voltar" id="btnVoltar">
+                    Voltar
+                </button>
+
+                <button class="btn-proximo" id="btnProximo">
+                    Próximo
+                </button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="js/popup.js?v=8" defer></script>
+    <script src="js/escolherarea.js?v=8" defer></script>
+</body>
+</html>

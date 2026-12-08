@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Instituto Federal</title>
+
+    <link rel="preload" href="css/base.css?v=8" as="style" />
+    <link rel="stylesheet" href="css/base.css?v=8" />
+    <link rel="stylesheet" href="css/login.css?v=8" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+  </head>
+
+  <body>
+    <div class="pagina">
+      <!-- LADO ESQUERDO -->
+      <aside class="lado-esquerdo">
+        <div class="logo">
+          <picture>
+            <source type="image/webp" srcset="assets/logoif-160.webp" />
+            <img src="assets/logoif-160.webp" width="80" height="77" loading="lazy" decoding="async" alt="Logo Instituto Federal" />
+          </picture>
+        </div>
+
+        <h2>INSTITUTO<br />FEDERAL</h2>
+        <div class="linha"></div>
+        <p>Ceará</p>
+        <span>Campus<br />Cedro</span>
+      </aside>
+
+      <!-- LADO DIREITO -->
+      <main class="lado-direito">
+        <div class="logo-superior">
+          <picture>
+            <source type="image/webp" srcset="assets/logot-160.webp" />
+            <img src="assets/logot-160.webp" width="90" height="90" loading="lazy" decoding="async" alt="Logo Campus Cedro" />
+          </picture>
+        </div>
+
+        <section class="login">
+          <div class="titulo-login">
+            <h1>Bom Dia!</h1>
+            <p>Acesse sua conta para continuar</p>
+          </div>
+
+          <form>
+            <div class="grupo-campo">
+              <label for="matricula">Usuário</label>
+              <input
+                required
+                type="text"
+                id="matricula"
+                name="matricula"
+                placeholder="Digite sua matrícula"
+                autocomplete="username"
+              />
+            </div>
+
+            <div class="grupo-campo">
+              <label for="senha">Senha</label>
+              <div class="campo-senha">
+                <input
+                  required
+                  type="password"
+                  id="senha"
+                  name="senha"
+                  placeholder="Digite sua senha"
+                  autocomplete="current-password"
+                />
+                <button
+                  class="icone-senha"
+                  type="button"
+                  id="icone-senha"
+                  aria-label="Mostrar senha"
+                  aria-pressed="false"
+                >
+                  <img src="assets/icons/olhofechado.svg" width="20" height="20" loading="lazy" decoding="async" alt="" />
+                </button>
+              </div>
+            </div>
+
+            <div class="recuperacao">
+              <a href="#" id="recuperacao-link">Esqueci minha senha</a>
+            </div>
+
+            <div class="botoes">
+              <button type="button" class="btn-criar" id="criarConta">Criar Conta</button>
+              <button type="submit" class="btn-entrar btn-bounce" id="enviar">Entrar</button>
+            </div>
+          </form>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-conteudo">
+        <div class="footer-secao footer-institucional">
+          <div class="footer-logo">
+            <picture>
+              <source type="image/webp" srcset="assets/logo-160.webp 160w, assets/logo-320.webp 320w" sizes="48px" />
+              <img src="assets/logo-160.webp" width="48" height="48" loading="lazy" decoding="async" alt="Instituto Federal" />
+            </picture>
+          </div>
+          <div>
+            <h3>Instituto Federal do Ceará</h3>
+            <p>Campus Cedro</p>
+          </div>
+        </div>
+
+        <div class="footer-divisor"></div>
+
+        <div class="footer-secao footer-navegacao">
+          <h3>Navegação</h3>
+          <nav>
+            <a href="#">Início</a>
+            <a href="#">Sobre</a>
+            <a href="#">Contato</a>
+            <a href="#">Suporte</a>
+          </nav>
+        </div>
+
+        <div class="footer-divisor"></div>
+
+        <div class="footer-secao footer-contato">
+          <h3>Atendimento</h3>
+          <p>Campus Cedro</p>
+          <p>Ceará - Brasil</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2026 Instituto Federal do Ceará - Campus Cedro</p>
+        <p>Todos os direitos reservados.</p>
+      </div>
+    </footer>
+
+    <script src="js/popup.js?v=8" defer></script>
+    <script src="js/login.js?v=8" defer></script>
+  </body>
+</html>

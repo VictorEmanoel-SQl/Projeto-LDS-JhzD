@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Validação de Presença - Portal IFCE Eventos</title>
+
+  <script src="js/auth-guard.js?v=8"></script>
+  <link rel="preload" href="css/base.css?v=8" as="style">
+  <link rel="stylesheet" href="css/base.css?v=8">
+  <link rel="stylesheet" href="css/evento.css?v=8">
+  <link rel="stylesheet" href="css/validacao-presenca.css?v=8">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+  <div class="pagina-evento">
+
+    <header class="cabecalho">
+      <div class="logo-titulo">
+        <picture>
+          <source type="image/webp" srcset="assets/logo-160.webp 160w, assets/logo-320.webp 320w" sizes="48px">
+          <img src="assets/logo-160.webp" width="48" height="48" loading="lazy" decoding="async" alt="Logo IFCE">
+        </picture>
+        <h2>Portal IFCE Eventos</h2>
+      </div>
+      <div class="perfil" aria-label="Perfil"><i class="fa-regular fa-user" aria-hidden="true"></i></div>
+    </header>
+
+    <main class="conteudo-validacao">
+      <button type="button" class="voltar" id="voltar">
+        <i class="fa-solid fa-chevron-left" aria-hidden="true"></i> Voltar
+      </button>
+
+      <section class="titulo-area">
+        <div>
+          <h1>Validação de presença</h1>
+          <p id="nome-evento">—</p>
+        </div>
+        <button type="button" class="btn-evento" id="btn-adicionar-topo">Adicionar participante</button>
+      </section>
+
+      <section class="contadores">
+        <div class="card-presenca">
+          <h2 id="total-presentes">0</h2>
+          <p>Presença</p>
+        </div>
+        <div class="card-ausente">
+          <h2 id="total-ausentes">0</h2>
+          <p>Ausente</p>
+        </div>
+      </section>
+
+      <section class="formulario">
+        <h2>Adicionar participante</h2>
+        <form id="form-participante">
+          <div class="campos">
+            <div class="campo">
+              <label for="nome">Nome:</label>
+              <input type="text" id="nome" placeholder="Nome do participante" required>
+            </div>
+            <div class="campo">
+              <label for="email">E-mail:</label>
+              <input type="email" id="email" placeholder="email@exemplo.com" required>
+            </div>
+          </div>
+          <div class="botoes-formulario">
+            <button type="submit" class="btn-evento btn-adicionar">Adicionar</button>
+            <button type="reset" class="btn-evento secundario">Cancelar</button>
+          </div>
+        </form>
+      </section>
+
+      <div class="pesquisa">
+        <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input type="search" id="busca-participantes" placeholder="Buscar participantes..." aria-label="Buscar participantes">
+      </div>
+
+      <section class="lista-participantes" id="lista-participantes">
+        <p>Nenhum participante se cadastrou nesse evento.</p>
+      </section>
+
+      <a href="#top" class="voltar-topo" aria-label="Voltar ao topo">
+        <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+      </a>
+    </main>
+
+    <footer class="rodape">
+      <div class="sobre">
+        <div class="logo-rodape">
+          <img src="assets/logo-160.webp" alt="Logo IFCE">
+          <h3>Portal IFCE Eventos</h3>
+        </div>
+        <p>Plataforma de visualização<br>de Eventos no IFCE - Campus<br>Cedro.</p>
+      </div>
+      <div class="contato">
+        <h3>Contato</h3>
+        <p><i class="fa-regular fa-envelope" aria-hidden="true"></i> Ifce31@gmail.com</p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> (88) 9 9999-9999</p>
+        <p><i class="fa-solid fa-location-arrow" aria-hidden="true"></i> Rua João Pessoa, 123, Cedro-CE</p>
+      </div>
+      <div class="desenvolvedores">
+        <h3>Desenvolvedores</h3>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> Alisson</p>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> Ana Clara</p>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> João Vitor</p>
+        <p><i class="fa-regular fa-user" aria-hidden="true"></i> Victor Emanuel</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <script src="js/popup.js?v=8" defer></script>
+  <script src="js/evento-comum.js?v=8" defer></script>
+  <script src="js/validacao-presenca.js?v=8" defer></script>
+</body>
+</html>

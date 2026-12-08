@@ -1,0 +1,44 @@
+# ==========================================
+# Node.js - dependências
+# ==========================================
+node_modules/
+
+# ==========================================
+# Variáveis de ambiente (SEGREDOS - nunca commite)
+# ==========================================
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# Logs
+# ==========================================
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ==========================================
+# Uploads de usuários (multer)
+# ==========================================
+web/uploads/*
+!web/uploads/.gitkeep
+
+# ==========================================
+# IDEs e editores
+# ==========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Arquivos locais / temporários
+# ==========================================
+RELATORIO_OTIMIZACAO_PERFORMANCE.txt
+debug.log
+_temp-*

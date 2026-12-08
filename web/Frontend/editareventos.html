@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Evento - Portal IFCE Eventos</title>
+
+    <script src="js/auth-guard.js?v=8"></script>
+    <link rel="preload" href="css/base.css?v=8" as="style">
+    <link rel="stylesheet" href="css/base.css?v=8">
+    <link rel="stylesheet" href="css/criareventos.css?v=8">
+    <link rel="stylesheet" href="css/editareventos.css?v=8">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            <picture>
+                <source type="image/webp" srcset="assets/logo-160.webp 160w, assets/logo-320.webp 320w" sizes="48px">
+                <img src="assets/logo-160.webp" width="48" height="48" loading="lazy" decoding="async" alt="Logo IFCE">
+            </picture>
+            <h2>Portal IFCE Eventos</h2>
+        </div>
+    </header>
+
+    <main class="principal">
+        <section class="introducao">
+            <h1>Editar Evento</h1>
+        </section>
+
+        <form class="formulario" id="formEvento">
+            <label class="titulo-imagem">Imagem do evento (deixe em branco para manter a atual):</label>
+
+            <div class="topo-formulario">
+                <label class="area-imagem" for="imagem">
+                    <i aria-hidden="true">▣</i>
+                    <img id="preview" alt="Prévia da imagem" loading="lazy" decoding="async">
+                    <input type="file" id="imagem" accept="image/jpeg,image/png,image/webp,image/gif">
+                </label>
+
+                <div class="campos-principais">
+                    <div class="campo">
+                        <label for="titulo">Título do evento:</label>
+                        <input type="text" id="titulo" placeholder="Ex: São João" required>
+                    </div>
+                    <div class="campo">
+                        <label for="palestrante">Palestrante:</label>
+                        <input type="text" id="palestrante" placeholder="Ex: Lyrane" required>
+                    </div>
+                    <div class="campo">
+                        <label for="organizador">Organizador:</label>
+                        <input type="text" id="organizador" placeholder="Ex: Festejo" required>
+                    </div>
+                </div>
+            </div>
+
+            <div class="linha tres-colunas">
+                <div class="campo">
+                    <label for="data">Data:</label>
+                    <input type="date" id="data" required>
+                </div>
+                <div class="campo">
+                    <label for="inicio">Inicia:</label>
+                    <input type="time" id="inicio" required>
+                </div>
+                <div class="campo">
+                    <label for="finaliza">Finaliza:</label>
+                    <input type="time" id="finaliza" required>
+                </div>
+            </div>
+
+            <div class="linha duas-colunas">
+                <div class="campo">
+                    <label for="local">Local:</label>
+                    <input type="text" id="local" placeholder="Ex: Cantina, em frente a CCA" required>
+                </div>
+                <div class="campo">
+                    <label for="vagas">Número de vagas:</label>
+                    <input type="number" id="vagas" placeholder="Ex: 100" min="1" required>
+                </div>
+            </div>
+            <label class="aviso" for="com-atividades">
+                <input type="checkbox" id="com-atividades">
+                <span class="texto-aviso">
+                    <strong>Eventos com atividades internas</strong>
+                    <small>Cadastre diversas atividades para este evento</small>
+                </span>
+            </label>
+
+
+            <div class="botoes">
+                <button type="submit" class="btn-bounce">Salvar alterações</button>
+                <button type="button" class="cancelar" id="cancelar-edicao">Cancelar</button>
+            </div>
+        </form>
+
+        <section class="atividades-edicao">
+            <div class="titulo-atividades-edicao">
+                <h2>Atividades deste evento</h2>
+                <button type="button" id="adicionar-atividade" class="btn-bounce">
+                    <i class="fa-solid fa-plus" aria-hidden="true"></i> Adicionar nova atividade
+                </button>
+            </div>
+            <div class="lista-atividades-edicao" id="lista-atividades-edicao">
+                <p>Carregando atividades...</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="sobre">
+            <div class="logo rodape-logo">
+                <picture>
+                    <source type="image/webp" srcset="assets/logo-160.webp 160w, assets/logo-320.webp 320w" sizes="50px">
+                    <img src="assets/logo-160.webp" width="50" height="50" loading="lazy" decoding="async" alt="Logo IFCE">
+                </picture>
+                <h3>Portal IFCE Eventos</h3>
+            </div>
+            <p>Plataforma de visualização<br>de Eventos no IFCE - Campus<br>Cedro.</p>
+        </div>
+        <div class="contato">
+            <h3>Contato</h3>
+            <p><i aria-hidden="true">✉</i> lfce31@gmail.com</p>
+            <p><i aria-hidden="true">☎</i> (88) 9 4002-8922</p>
+            <p><i aria-hidden="true">➤</i> Rua João Pessoa, 123, Cedro-CE</p>
+        </div>
+        <div class="desenvolvedores">
+            <h3>Desenvolvedores</h3>
+            <p><i aria-hidden="true">♙</i> Alisson</p>
+            <p><i aria-hidden="true">♙</i> Ana Clara</p>
+            <p><i aria-hidden="true">♙</i> João Vitor</p>
+            <p><i aria-hidden="true">♙</i> Victor Emanuel</p>
+        </div>
+    </footer>
+
+    <script src="js/popup.js?v=8" defer></script>
+    <script src="js/editareventos.js?v=8" defer></script>
+</body>
+</html>

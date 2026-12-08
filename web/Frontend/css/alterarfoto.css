@@ -1,0 +1,229 @@
+body {
+    background-color: #ffffdc;
+    min-height: 100vh;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    width: 100%;
+    height: 135px;
+    background-color: #17651c;
+
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding: 0 60px;
+    color: white;
+}
+
+.cabecalho img {
+    width: 75px;
+    height: 75px;
+    object-fit: contain;
+    background: white;
+    border-radius: 9px;
+}
+
+.cabecalho h2 {
+    font-size: 28px;
+}
+
+/* CONTEÚDO */
+
+main {
+    position: relative;
+    min-height: calc(100vh - 135px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* BOTÃO VOLTAR */
+
+.voltar {
+    position: absolute;
+    top: 25px;
+    left: 45px;
+
+    background-color: #17651c;
+    color: white;
+    text-decoration: none;
+
+    padding: 18px 42px;
+    border-radius: 12px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* CARD */
+
+.card {
+    width: 535px;
+    min-height: 665px;
+
+    background-color: #17651c;
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding: 42px 65px;
+    margin:20px 0;
+    color: white;
+    text-align: center;
+}
+
+.card h1 {
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.card p {
+    font-size: 21px;
+    line-height: 1.3;
+    color: #e5e5d5;
+}
+
+/* ÍCONE DE PERFIL */
+
+.perfil {
+    width: 105px;
+    height: 105px;
+
+    background-color: #ffffdc;
+    color: #17651c;
+
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin: 38px 0 20px;
+}
+
+.perfil i {
+    font-size: 55px;
+}
+
+/* ÁREA DE UPLOAD */
+
+.area-upload {
+    width: 100%;
+    height: 200px;
+
+    background-color: #ffffdc;
+    color: #28552b;
+
+    border-radius: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 20px;
+    cursor: pointer;
+}
+
+.area-upload i {
+    font-size: 45px;
+}
+
+.area-upload span {
+    font-size: 17px;
+    line-height: 1.4;
+}
+
+.area-upload small {
+    font-size: 14px;
+}
+
+#imagem {
+    display: none;
+}
+
+/* SALVAR */
+
+.salvar {
+    width: 100%;
+    height: 52px;
+
+    margin-top: 45px;
+
+    border: none;
+    border-radius: 10px;
+
+    background-color: white;
+    color: #28552b;
+
+    font-size: 23px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+.salvar:hover {
+    background-color: #e8e8d5;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 600px) {
+
+    .cabecalho {
+        height: 100px;
+        padding: 0 20px;
+        gap: 15px;
+    }
+
+    .cabecalho img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .cabecalho h2 {
+        font-size: 19px;
+    }
+
+    main {
+        padding: 100px 15px 30px;
+        min-height: calc(100vh - 100px);
+    }
+
+    .voltar {
+        top: 20px;
+        left: 15px;
+        padding: 13px 20px;
+        font-size: 16px;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 420px;
+        min-height: auto;
+        padding: 35px 25px;
+    }
+
+    .card h1 {
+        font-size: 26px;
+    }
+
+    .card p {
+        font-size: 17px;
+    }
+
+    .area-upload {
+        height: 180px;
+    }
+
+    .area-upload span {
+        font-size: 14px;
+    }
+
+    .salvar {
+        margin-top: 30px;
+    }
+}

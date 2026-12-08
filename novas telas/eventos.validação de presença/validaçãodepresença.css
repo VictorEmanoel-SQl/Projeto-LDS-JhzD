@@ -1,0 +1,436 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ffffdc;
+}
+
+.pagina {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0 ;
+    background: #ffffdc;
+}
+
+/* CABEÇALHO */
+
+.cabecalho {
+    height: 90px;
+    background: #17651c;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 45px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    color: white;
+}
+
+.logo img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+    background: white;
+    border-radius: 9px;
+    padding: 5px;
+}
+
+.logo h3 {
+    font-size: 18px;
+}
+
+.perfil {
+    width: 42px;
+    height: 42px;
+    background: #ffffdc;
+    color: #17651c;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+/* CONTEÚDO */
+
+.conteudo {
+    padding: 35px 70px 80px;
+    position: relative;
+}
+
+.voltar {
+    display: block;
+    color: black;
+    font-size: 35px;
+    text-decoration: none;
+}
+
+.conteudo > h1 {
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+/* EVENTO PRINCIPAL */
+
+.evento {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.imagem-evento {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 14px;
+}
+
+.informacoes h2 {
+    font-size: 27px;
+    margin: 22px 0;
+}
+
+.botoes {
+    display: flex;
+    gap: 15px;
+}
+
+.botoes button,
+.validacao button {
+    flex: 1;
+    height: 48px;
+    border: 2px solid #8ba783;
+    background: white;
+    border-radius: 12px;
+    color: #37643a;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.botoes button:hover,
+.validacao button:hover {
+    background: #e5f0df;
+}
+
+.detalhe {
+    color: #547b4d;
+    font-size: 14px;
+    margin: 12px 0;
+}
+
+.dados {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 25px 0;
+    font-size: 14px;
+}
+
+.descricao {
+    font-size: 15px;
+    line-height: 1.4;
+    margin-top: 25px;
+}
+
+/* VALIDAÇÃO DE PRESENÇA */
+
+.validacao {
+    margin: 30px 5px;
+    border: 2px solid #8ba783;
+    border-radius: 14px;
+    background: white;
+    padding: 18px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.validacao h3 {
+    color: #37643a;
+    margin-bottom: 5px;
+}
+
+.validacao p {
+    color: #547b4d;
+    font-size: 14px;
+}
+
+.validacao button {
+    flex: none;
+    width: 220px;
+    height: 45px;
+}
+
+/* TÍTULO DAS ATIVIDADES */
+
+.titulo-atividades {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 25px 0 35px;
+}
+
+.titulo-atividades h2 {
+    font-size: 34px;
+}
+
+.adicionar {
+    background: #17651c;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 22px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.adicionar:hover {
+    background: #104c15;
+}
+
+/* CARDS DAS ATIVIDADES */
+
+.cards-atividades {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    padding: 0 40px;
+}
+
+.card-atividade {
+    display: grid;
+    grid-template-columns: 43% 57%;
+    align-items: center;
+    background: #fffef0;
+    border: 1.5px solid #9aaf91;
+    border-radius: 15px;
+    padding: 12px;
+    gap: 25px;
+}
+
+.card-atividade img {
+    width: 100%;
+    height: 185px;
+    object-fit: cover;
+    border: 6px solid #17651c;
+    border-radius: 15px;
+}
+
+.conteudo-card {
+    padding: 8px 12px;
+}
+
+.conteudo-card h2 {
+    font-size: 24px;
+    margin-bottom: 16px;
+    color: #111;
+}
+
+.conteudo-card p {
+    color: #547b4d;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.dados-card {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin: 22px 0;
+    font-size: 13px;
+    color: #222;
+}
+
+.botoes-card {
+    display: flex;
+    gap: 15px;
+}
+
+.botoes-card button {
+    flex: 1;
+    height: 38px;
+    background: white;
+    border: 1.5px solid #8ba783;
+    border-radius: 9px;
+    color: #37643a;
+    font-weight: bold;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.botoes-card button:hover {
+    background: #e5f0df;
+}
+
+/* BOTÃO VOLTAR AO TOPO */
+
+.topo {
+    position: absolute;
+    right: 40px;
+    bottom: 25px;
+    width: 45px;
+    height: 45px;
+    background: #17651c;
+    color: white;
+    text-decoration: none;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+}
+
+/* RODAPÉ */
+
+.rodape {
+    background: #17651c;
+    color: white;
+    padding: 30px 55px;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.rodape .logo img {
+    width: 55px;
+    height: 55px;
+}
+
+.rodape .logo h3 {
+    font-size: 16px;
+}
+
+.rodape p {
+    font-size: 13px;
+    margin-top: 10px;
+    line-height: 1.4;
+}
+
+.rodape h3 {
+    font-size: 17px;
+    margin-bottom: 10px;
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 768px) {
+
+    .pagina {
+        margin: 0;
+    }
+
+    .cabecalho {
+        padding: 0 18px;
+        height: 75px;
+    }
+
+    .logo img {
+        width: 45px;
+        height: 45px;
+    }
+
+    .logo h3 {
+        font-size: 15px;
+    }
+
+    .conteudo {
+        padding: 25px 20px 85px;
+    }
+
+    .evento {
+        grid-template-columns: 1fr;
+    }
+
+    .imagem-evento {
+        height: 260px;
+    }
+
+    .informacoes h2 {
+        font-size: 23px;
+    }
+
+    .validacao {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .validacao button {
+        width: 100%;
+    }
+
+    .titulo-atividades {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .titulo-atividades h2 {
+        font-size: 29px;
+    }
+
+    .cards-atividades {
+        padding: 0;
+    }
+
+    .card-atividade {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .card-atividade img {
+        height: 200px;
+    }
+
+    .conteudo-card {
+        padding: 10px;
+    }
+
+    .dados-card {
+        flex-wrap: wrap;
+    }
+
+    .rodape {
+        flex-direction: column;
+        padding: 30px 25px;
+        gap: 30px;
+    }
+
+    .topo {
+        right: 20px;
+        bottom: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+
+    .botoes {
+        gap: 8px;
+    }
+
+    .botoes button {
+        font-size: 13px;
+    }
+
+    .card-atividade img {
+        height: 180px;
+    }
+
+    .descricao {
+        font-size: 14px;
+    }
+
+    .dados {
+        flex-wrap: wrap;
+    }
+}
